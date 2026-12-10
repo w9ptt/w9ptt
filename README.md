@@ -11,7 +11,7 @@ c++, c#, python and imgui. i build tools, game utilities, and ui.
 <br><br>
 
 ![windows](https://img.shields.io/badge/windows-development-111111?style=flat-square\&logo=windows)
-![ui](https://img.shields.io/badge/ui-imgui-111111?style=flat-square)
+![ui](https://img.shields.io/badge/imgui-design-111111?style=flat-square)
 ![profile views](https://komarev.com/ghpvc/?username=w9ptt\&style=flat-square\&color=111111)
 
 </div>
