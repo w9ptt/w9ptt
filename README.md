@@ -1,26 +1,41 @@
 <div align="center">
 
-<p>&nbsp;</p>
-
 # w9ptt
 
-C++, C#, Python, ImGui.
+c++, c#, python and imgui. i build tools, game utilities, and ui.
 
-I build tools, game utilities, and UI.
+<br>
 
-<br/>
+<img src="https://skillicons.dev/icons?i=cpp,cs,python,visualstudio,github,discord" />
 
-<img src="assets/cpp.svg" width="36" height="36" alt="C++" />
-&nbsp;&nbsp;&nbsp;
-<img src="assets/csharp.svg" width="36" height="36" alt="C#" />
-&nbsp;&nbsp;&nbsp;
-<img src="assets/imgui.svg" width="36" height="36" alt="ImGui" />
-&nbsp;&nbsp;&nbsp;
-<img src="assets/python.svg" width="36" height="36" alt="Python" />
-&nbsp;&nbsp;&nbsp;
+<br><br>
 
-<br/><br/>
+![windows](https://img.shields.io/badge/windows-development-111111?style=flat-square\&logo=windows)
+![ui](https://img.shields.io/badge/ui-imgui-111111?style=flat-square)
+![profile views](https://komarev.com/ghpvc/?username=w9ptt\&style=flat-square\&color=111111)
 
-<img src="https://hits.sh/github.com/w9ptt/profile.svg?style=flat&label=views&color=8b949e" alt="Profile views" />
+</div>
+
+---
+
+### about
+
+i mainly work in c++, c# and python, and i like building tools, game utilities and ui with mainly using imgui. most of my time goes into learning more about windows development and programming in general.
+
+i recently started using github, so there isn't much here yet, but i'll post tools and experiments as i go.
+
+### tools
+
+`visual studio` · `github` · `claude` · `discord` · `forums`
+
+### contact
+
+PM @6966996669 on discord.
+
+---
+
+<div align="center">
+
+<sub>thanks for checking out my profile.</sub>
 
 </div>
